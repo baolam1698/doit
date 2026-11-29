@@ -53,4 +53,4 @@ python3 task_cli.py list done
 ```
 
 ## 📜 License
-Open-source under the **MIT License**.
+Open-source under the **MIT License**. 
