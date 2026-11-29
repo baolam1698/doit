@@ -12,13 +12,6 @@ A fast, zero-dependency command-line app to manage your daily tasks right from t
 - **Delete Tasks** → Remove completed or unwanted tasks cleanly.
 - **Filter Lists** → View all tasks or filter by status (`todo`, `in-progress`, `done`).
 
-## 🗂 Project Structure
-```text
-doit/
-├── task_cli.py    # Main CLI script and JSON storage logic
-├── tasks.json     # Auto-created file where your tasks are saved
-└── README.md      # Project documentation
-```
 
 ## ⚡ Installation
 Requires **Python 3.8+** (uses built-in modules only).
