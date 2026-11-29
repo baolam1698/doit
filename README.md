@@ -14,7 +14,6 @@ A fast, zero-dependency command-line app to manage your daily tasks right from t
 
 
 ## ⚡ Installation
-Requires **Python 3.8+** (uses built-in modules only).
 
 ```bash
 git clone [https://github.com/baolam1698/doit.git](https://github.com/baolam1698/doit.git)
@@ -22,7 +21,6 @@ cd doit
 ```
 
 ## 🚀 Usage
-Run commands directly with `python3 task_cli.py`:
 
 ```bash
 # Add a new task
