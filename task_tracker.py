@@ -44,7 +44,7 @@ def add_task(description):
 
     tasks.append(new_task)
     save_tasks(tasks)
-    print("Task added successfully! ID:", new_id
+    print("Task added successfully! ID:", new_id)
 def list_tasks(status_filter=None):
     tasks = load_tasks()
 
