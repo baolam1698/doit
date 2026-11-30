@@ -44,13 +44,35 @@ def add_task(description):
 
     tasks.append(new_task)
     save_tasks(tasks)
-    print("Task added successfully! ID:", new_id)
+    print("Task added successfully! ID:", new_id
+def list_tasks(status_filter=None):
+    tasks = load_tasks()
 
+    if len(tasks) == 0:
+        print("No tasks found.")
+        return
+    found = False
+    for task in tasks:
+        if status_filter is None or task["status"] == status_filter:
+            print(f"[{task['id']}] {task['description']} ({task['status']})")
+            found = True
+    if not found:
+        print("No tasks found with status:", status_filter)
+
+args = sys.argv
 
 args = sys.argv
 
 if len(args) == 3 and args[1] == "add":
     task_name = args[2]
     add_task(task_name)
+
+elif len(args) == 2 and args[1] == "list":
+    list_tasks()
+
+elif len(args) == 3 and args[1] == "list":
+    status = args[2]
+    list_tasks(status)
+
 else:
-    print('Usage: python3 task_cli.py add "Task name"')
+    print("Invalid command.")
